@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>sri anjaney Food Hub | Hyderabad</title>
+
+    <style>
+
+        /* BASIC SETTINGS */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fffaf2;
+            color: #29231f;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            background: #25170f;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #ffbd59;
+            font-size: 25px;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 520px;
+
+            background:
+                linear-gradient(
+                    rgba(0,0,0,0.55),
+                    rgba(0,0,0,0.65)
+                ),
+                url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #ffbd59;
+            color: #25170f;
+            padding: 13px 28px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #ffa500;
+            transform: scale(1.04);
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .section-description {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        /* MENU */
+
+        .menu-container {
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+
+            gap: 25px;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 13px;
+            overflow: hidden;
+
+            box-shadow: 0 4px 15px #00000015;
+
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .food-card h3 {
+            margin: 15px 0 8px;
+        }
+
+        .food-card p {
+            color: #b45309;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: #f3e5d4;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: 15px auto;
+            line-height: 1.8;
+        }
+
+        /* CONTACT */
+
+        .contact p {
+            margin: 15px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #25170f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            .hero {
+                min-height: 400px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <h2 class="logo">🍴 sri anjaney Food Hub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <h1>Welcome to sri anjaney Food Hub</h1>
+
+        <p>
+            Delicious Food, Amazing Taste,
+            Beautiful Moments!
+        </p>
+
+        <a href="#menu" class="btn">
+            Explore Our Menu
+        </a>
+
+    </section>
+
+
+    <!-- FOOD MENU -->
+
+    <section id="menu">
+
+        <h2 class="section-title">
+            Our Special Menu
+        </h2>
+
+        <p class="section-description">
+            Fresh and tasty food made with love.
+        </p>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1563379091339-03246963d96c?w=600"
+                    alt="Chicken Biryani">
+
+                <h3>Chicken Biryani</h3>
+
+                <p>₹220</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600"
+                    alt="Vegetarian Food">
+
+                <h3>Veg Biryani</h3>
+
+                <p>₹160</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600"
+                    alt="Chicken Fry">
+
+                <h3>Chicken Fry</h3>
+
+                <p>₹180</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600"
+                    alt="Fresh Juice">
+
+                <h3>Fresh Juice</h3>
+
+                <p>₹80</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600"
+                    alt="Paneer Curry">
+
+                <h3>Paneer Biryani</h3>
+
+                <p>₹190</p>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600"
+                    alt="Indian vegetarian curry">
+
+                <h3>Special Veg Curry</h3>
+
+                <p>₹150</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">
+            About Our Restaurant
+        </h2>
+
+        <p>
+            Welcome to sri anjaney Food Hub!
+
+            We believe that great food brings people together.
+            We offer delicious dishes prepared with quality
+            ingredients and care.
+
+            Visit us and enjoy wonderful food with your family
+            and friends.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">
+            Contact Us
+        </h2>
+
+        <p>📍 pallipadu, konijerla, khammam, Telangana</p>
+
+        <p>📞 +91 9676553544
+        </p>
+
+        <p>🕒 Open: 10 AM - 10 PM</p>
+
+        <a
+            href="https://wa.me/919676553544?text=Hello%20sri%20anjaney%20Food%20Hub"
+            class="btn"
+            target="_blank">
+
+            Order on WhatsApp
+
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 sri anjaney Food Hub.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed by Jayanth</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Welcome message
+
+        window.addEventListener("load", function() {
+
+            console.log(
+                "Welcome to Jayanth Food Hub Website!"
+            );
+
+        });
+
+        // Navigation click message
+
+        document.querySelectorAll("nav a").forEach(
+            function(link) {
+
+                link.addEventListener("click", function() {
+
+                    console.log(
+                        "You selected: " + link.textContent
+                    );
+
+                });
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
